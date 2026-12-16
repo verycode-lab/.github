@@ -43,7 +43,6 @@ All public SDK sources live in **[`verycode-lab/nearcord-sdk`](https://github.co
 | **TypeScript / Web / Node 22+ / Bun** | `npm install @nearcord/sdk` | [`js/`](https://github.com/verycode-lab/nearcord-sdk/tree/main/js) | Available on npm |
 | **Android & Android TV (Kotlin, API 26+)** | `com.nearcord:sdk:0.1.0` (`https://cdn.nearcord.com/maven`) | [`android/`](https://github.com/verycode-lab/nearcord-sdk/tree/main/android) | Available on CDN Maven |
 | **iOS & macOS (Swift 6, iOS 16+ / macOS 13+)** | `NearcordSDK` (`NearcordProto.xcframework`) | &mdash; | Coming soon |
-| **Desktop & Consumer Apps** | `Nearcord.app`, Live Translate, Nearcord TV, Kids TV, Signage | &mdash; | Coming soon |
 
 ```ts
 import { NearcordClient } from '@nearcord/sdk';
