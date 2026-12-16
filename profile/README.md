@@ -5,7 +5,7 @@
   </a>
   <h1>Verycode Lab</h1>
   <p>
-    Independent software engineering studio based in Nice, France.<br>
+    Independent software engineering studio.<br>
     Building <strong><a href="https://nearcord.com">Nearcord</a></strong> &mdash; end-to-end encrypted companion SDKs and native applications.
   </p>
   <p>
@@ -81,7 +81,7 @@ Give Claude Code, Codex, Antigravity, or Cursor clean machine-readable specs wit
 
 <div align="center">
   <sub>
-    <strong>Verycode Lab, SAS</strong> &middot; Nice, France &middot;
+    <strong>Verycode Lab, SAS</strong> &middot;
     <a href="https://verycode.org/products/">Products</a> &middot;
     <a href="https://nearcord.com/privacy">Privacy</a> &middot;
     <a href="https://nearcord.com/terms">Terms</a> &middot;
